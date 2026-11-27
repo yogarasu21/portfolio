@@ -5,40 +5,62 @@
 
 Welcome to my personal portfolio — a space where technology, creativity, design, and curiosity come together.
 
-## 🌐 Live Portfolio
+## 🌐 Explore My Portfolio
 
-[Explore My Portfolio](https://yogarasu21.github.io/portfolio/)
+- 📄 [View My PDF Portfolio](https://yogarasu21.github.io/portfolio/Shiitake_Portfolio.pdf)
+- 💻 [Explore My Portfolio Website](https://yogarasu21.github.io/portfolio/)
+
+Available in both English and Japanese.
 
 ## 👋 About Me
 
 I am a Master's student at the University of Aizu, Japan, specializing in Computer and Information Systems.
 
-Beyond technology, I am passionate about fashion, street styling, visual storytelling, and creative design. I enjoy exploring new ideas and combining analytical thinking with creative expression.
+Beyond technology, I am passionate about fashion, street styling, visual storytelling, and creative design. I enjoy combining analytical thinking with creative expression and exploring new perspectives.
 
-## 🎨 Areas of Interest
+My goal is to contribute to meaningful projects that connect technology, creativity, and people.
+
+## 🎨 Creative & Professional Interests
 
 - Creative Design
 - Photography & Videography
 - Writing & Editing
-- Digital Marketing & Public Relations
+- Public Relations & Marketing
 - Sales & Project Management
+- Administration & Business Operations
 - Artificial Intelligence & Technology
+- Fashion & Street Styling
 
-## ✨ Portfolio Features
+## ✨ Portfolio Highlights
 
-- Minimalist Japanese-inspired design
-- English and Japanese language support
-- Responsive website layout
+- Personal introduction and professional background
+- Japanese-inspired minimalist design
+- Bilingual content — English and Japanese
 - Academic and technical projects
-- Creative concepts and personal interests
-- Professional contact information
+- Creative concepts and visual storytelling
+- Fashion and personal interests
+- Responsive website design
 
-## 🛠️ Technologies
+## 🎓 Education
+
+**University of Aizu, Japan**
+
+Master's in Computer and Information Systems
+
+Expected Graduation: March 2027
+
+## 🛠️ Website Technologies
 
 - HTML5
 - CSS3
 - JavaScript
 - GitHub Pages
+
+## 🌏 Languages
+
+- Tamil — Native
+- English
+- Japanese
 
 ## 📍 Location
 
@@ -49,8 +71,16 @@ Fukushima, Japan 🇯🇵
 - [LinkedIn](https://www.linkedin.com/in/yogarasu04)
 - [GitHub](https://github.com/yogarasu21)
 
+## 🚀 Career Opportunities
+
+I am open to opportunities in creative industries, design, digital marketing, visual storytelling, project management, and technology.
+
+I look forward to collaborating with innovative teams, learning new skills, and contributing fresh perspectives.
+
 ---
 
-**Creativity has no boundaries. Technology is simply another way to express it.**
+> Creativity has no boundaries. Technology is simply another way to express it.
 
-© 2026 KUMAR Yogarasu
+**Imagine. Create. Innovate.**
+
+© 2026 KUMAR Yogarasu. All rights reserved.
